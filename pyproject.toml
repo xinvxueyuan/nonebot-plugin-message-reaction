@@ -1,6 +1,6 @@
 [project]
 name = "nonebot-plugin-message-reaction"
-version = "0.1.0"
+version = "0.1.1"
 description = "消息表态（emoji reaction）工具库（抽取自 zhenxun_bot parser_lite），提供三态表态 message_reaction 与装饰器 with_reaction"
 keywords = ["nonebot2", "nonebot", "bot", "reaction", "message-reaction", "emoji", "emoji-reaction"]
 readme = "README.md"
